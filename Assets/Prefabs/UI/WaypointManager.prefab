@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4654473530327067067
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7714128209711322110}
+  - component: {fileID: 5451960927673007852}
+  - component: {fileID: 7809924887355684127}
+  m_Layer: 0
+  m_Name: WaypointManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &7714128209711322110
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4654473530327067067}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &5451960927673007852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4654473530327067067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41490878e423a4444b0eae3c517cafb5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: GustavoSimone.WaypointSystem::WaypointSystem.WaypointManager
+  _waypointPrefab: {fileID: 6952186731467677775, guid: 012243f3f00c0dd458b1d961d7c8e994, type: 3}
+  _config: {fileID: 11400000, guid: 373f3ce6bf7db9249a5d3b03532c4dff, type: 2}
+  _indicatorContainer: {fileID: 7714128209711322110}
+  _targetCamera: {fileID: 0}
+  _player: {fileID: 0}
+  _initialPoolSize: 8
+--- !u!114 &7809924887355684127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4654473530327067067}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28057edcbc3638d41a811e914cf6099d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: GustavoSimone.WaypointSystem::WaypointSystem.WaypointHudSafeZone
+  _topProtectedPanel: {fileID: 0}
+  _bottomProtectedPanel: {fileID: 0}
+  _panelGap: 12

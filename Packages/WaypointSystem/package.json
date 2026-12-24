@@ -1,0 +1,23 @@
+{
+  "name": "com.gustavosimone.waypointsystem",
+  "version": "1.0.0",
+  "displayName": "Unity Waypoint Indicator System",
+  "description": "Modular Unity 6 screen-space waypoint and off-screen edge-clamping indicator package with Object Pooling, Priority & Distance Capping, Multi-Source Reference-Counted Hide Locks, Behind-Camera Projection, and Rotation-Aware HUD Safe-Zone Clamping.",
+  "unity": "6000.6",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0"
+  },
+  "author": {
+    "name": "Gustavo Simone",
+    "url": "https://github.com/Gustavo-Simone"
+  },
+  "keywords": [
+    "unity",
+    "waypoint",
+    "indicator",
+    "hud",
+    "offscreen",
+    "ui",
+    "object-pooling"
+  ]
+}

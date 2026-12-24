@@ -1,0 +1,20 @@
+# Unity text & YAML normalization
+* text=auto eol=lf
+
+*.cs diff=csharp text
+*.json text
+*.md text
+*.txt text
+*.asmdef text
+
+# Unity YAML assets
+*.mat merge=unityyamlmerge eol=lf
+*.unity merge=unityyamlmerge eol=lf
+*.prefab merge=unityyamlmerge eol=lf
+*.asset merge=unityyamlmerge eol=lf
+*.meta merge=unityyamlmerge eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.gif binary
